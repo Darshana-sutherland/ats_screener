@@ -1,0 +1,21 @@
+We are seeking a Senior Software Engineer with 5+ years of experience in designing and developing scalable web applications and cloud-based solutions. 
+
+The ideal candidate will have strong programming expertise in Python, Java, JavaScript, and SQL, along with hands-on experience in building REST APIs and full-stack web applications using React, Node.js, and Django. 
+
+Experience with cloud platforms (AWS and Azure), containerization (Docker, Kubernetes), and CI/CD tools (Jenkins, Git) is required. 
+
+Candidates should have a proven track record of optimizing application performance, working in Agile/Scrum teams, and deploying secure, reliable enterprise-grade software.
+
+Responsibilities:
+- Develop and maintain scalable web applications and APIs.
+- Design and deploy cloud-native applications using AWS/Azure.
+- Optimize application performance and database queries.
+- Collaborate with cross-functional teams in Agile environment.
+- Implement CI/CD pipelines using Jenkins and Git.
+
+Requirements:
+- Bachelor’s degree in Computer Science or related field.
+- 5+ years of software engineering experience.
+- Proficiency in Python, Java, JavaScript, and SQL.
+- Experience with React, Node.js, Django, REST APIs.
+- Cloud deployment experience with AWS, Azu

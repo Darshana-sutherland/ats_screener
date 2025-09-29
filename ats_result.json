@@ -1,0 +1,25 @@
+{
+  "Job Summary": "Senior Software Engineer with 5+ years of experience in designing and developing scalable web applications and cloud-based solutions. Strong programming expertise in Python, Java, JavaScript, and SQL. Hands-on experience in building REST APIs and full-stack web applications using React, Node.js, and Django. Experience with cloud platforms (AWS, Azure), containerization (Docker, Kubernetes), and CI/CD tools (Jenkins, Git). Proven track record of optimizing application performance and working in Agile/Scrum teams.",
+  "Resume Summary": "Results-driven software engineer with 5+ years of experience in developing scalable web applications and cloud-based solutions. Proficient in Python, Java, JavaScript, SQL, React, Node.js, Django, REST APIs, AWS, Azure, Docker, Kubernetes, Git, and Jenkins. Developed enterprise-level applications and optimized performance by 30%. Collaborated in Agile/Scrum teams.",
+  "ATS Score": 95,
+  "Fit Verdict": "Strong Fit",
+  "Matched Skills": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "SQL",
+    "React",
+    "Node.js",
+    "Django",
+    "REST APIs",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Git",
+    "Jenkins"
+  ],
+  "Missing Skills": [],
+  "Feedback": "The candidate is a strong fit for the position, demonstrating all required skills and relevant experience. Their background in cloud solutions and performance optimization aligns well with the job requirements. Consider moving forward with the interview process.",
+  "raw_model_output": "```json\n{\n  \"Job Summary\": \"Senior Software Engineer with 5+ years of experience in designing and developing scalable web applications and cloud-based solutions. Strong programming expertise in Python, Java, JavaScript, and SQL. Hands-on experience in building REST APIs and full-stack web applications using React, Node.js, and Django. Experience with cloud platforms (AWS, Azure), containerization (Docker, Kubernetes), and CI/CD tools (Jenkins, Git). Proven track record of optimizing application performance and working in Agile/Scrum teams.\",\n  \"Resume Summary\": \"Results-driven software engineer with 5+ years of experience in developing scalable web applications and cloud-based solutions. Proficient in Python, Java, JavaScript, SQL, React, Node.js, Django, REST APIs, AWS, Azure, Docker, Kubernetes, Git, and Jenkins. Developed enterprise-level applications and optimized performance by 30%. Collaborated in Agile/Scrum teams.\",\n  \"ATS Score\": 95,\n  \"Fit Verdict\": \"Strong Fit\",\n  \"Matched Skills\": [\n    \"Python\",\n    \"Java\",\n    \"JavaScript\",\n    \"SQL\",\n    \"React\",\n    \"Node.js\",\n    \"Django\",\n    \"REST APIs\",\n    \"AWS\",\n    \"Azure\",\n    \"Docker\",\n    \"Kubernetes\",\n    \"Git\",\n    \"Jenkins\"\n  ],\n  \"Missing Skills\": [],\n  \"Feedback\": \"The candidate is a strong fit for the position, demonstrating all required skills and relevant experience. Their background in cloud solutions and performance optimization aligns well with the job requirements. Consider moving forward with the interview process.\"\n}\n```"
+}
